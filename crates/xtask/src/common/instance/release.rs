@@ -71,9 +71,8 @@ impl Release {
             assets: Vec<GithubReleaseAsset>,
         }
 
-        let url = format!(
-            "https://api.github.com/repos/archivv-nptel/granola/releases/tags/v{version}"
-        );
+        let url =
+            format!("https://api.github.com/repos/archivv-nptel/granola/releases/tags/v{version}");
 
         let client = reqwest::Client::builder()
             .user_agent("Meilisearch bench xtask")

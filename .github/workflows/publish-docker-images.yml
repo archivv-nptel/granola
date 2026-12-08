@@ -9,8 +9,6 @@ on:
     tags-ignore:
       - latest
   # Both `schedule` and `workflow_dispatch` build the nightly tag
-  schedule:
-    - cron: '0 23 * * *' # Every day at 11:00pm
   workflow_dispatch:
 
 jobs:
