@@ -16,10 +16,7 @@ http_addr = "localhost:7700"
 # https://www.meilisearch.com/docs/learn/configuration/instance_options#master-key
 # master_key = "YOUR_MASTER_KEY_VALUE"
 
-# Deactivates Meilisearch's built-in telemetry when provided.
-# Meilisearch automatically collects data from all instances that do not opt out using this flag.
-# All gathered data is used solely for the purpose of improving Meilisearch, and can be deleted at any time.
-# https://www.meilisearch.com/docs/learn/configuration/instance_options#disable-analytics
+# Telemetry is disabled by default. Set no_analytics = false to opt in.
 # no_analytics = true
 
 # Sets the maximum size of accepted payloads.

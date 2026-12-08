@@ -34,3 +34,6 @@ crates/milli/fuzz/update::facet::incremental::fuzz::fuzz/
 **/meilisearch-openapi.json
 # Error codes
 **/meilisearch-error-codes.json
+
+# Vendored mini-dashboard release assets
+!/vendor/mini-dashboard/build.zip

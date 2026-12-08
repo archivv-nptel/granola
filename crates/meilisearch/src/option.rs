@@ -242,14 +242,17 @@ pub struct Opt {
     #[clap(long, env = MEILI_TASK_WEBHOOK_AUTHORIZATION_HEADER)]
     pub task_webhook_authorization_header: Option<String>,
 
-    /// Deactivates Meilisearch's built-in telemetry when provided.
-    ///
-    /// Meilisearch automatically collects data from all instances that
-    /// do not opt out using this flag. All gathered data is used solely
-    /// for the purpose of improving Meilisearch, and can be deleted
-    /// at any time.
-    #[serde(default)] // we can't send true
-    #[clap(long, env = MEILI_NO_ANALYTICS)]
+    /// Disables telemetry by default. Use --no-analytics=false to opt in.
+    #[serde(default = "default_no_analytics")]
+    #[clap(
+        long,
+        env = MEILI_NO_ANALYTICS,
+        action = clap::ArgAction::Set,
+        default_value_t = default_no_analytics(),
+        num_args = 0..=1,
+        require_equals = true,
+        default_missing_value = "true"
+    )]
     pub no_analytics: bool,
 
     /// Sets the maximum size of the index. Value must be given in bytes or explicitly
@@ -523,6 +526,10 @@ pub struct Opt {
     /// Format must be TOML.
     #[clap(long)]
     pub config_file_path: Option<PathBuf>,
+}
+
+fn default_no_analytics() -> bool {
+    true
 }
 
 impl Opt {

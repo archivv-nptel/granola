@@ -1,83 +1,14 @@
-<p align="center">
-  <a href="https://www.meilisearch.com/?utm_campaign=oss&utm_source=github&utm_medium=meilisearch&utm_content=logo#gh-light-mode-only" target="_blank">
-    <img src="assets/meilisearch-logo-light.svg?sanitize=true#gh-light-mode-only">
-  </a>
-  <a href="https://www.meilisearch.com/?utm_campaign=oss&utm_source=github&utm_medium=meilisearch&utm_content=logo#gh-dark-mode-only" target="_blank">
-    <img src="assets/meilisearch-logo-dark.svg?sanitize=true#gh-dark-mode-only">
-  </a>
-</p>
+# Granola
 
-<h4 align="center">
-  <a href="https://www.meilisearch.com/?utm_campaign=oss&utm_source=github&utm_medium=meilisearch&utm_content=nav">Website</a> |
-  <a href="https://www.meilisearch.com/roadmap">Roadmap</a> |
-  <a href="https://www.meilisearch.com/cloud?utm_campaign=oss&utm_source=github&utm_medium=meilisearch&utm_content=nav">Meilisearch Cloud</a> |
-  <a href="https://blog.meilisearch.com/?utm_campaign=oss&utm_source=github&utm_medium=meilisearch&utm_content=nav">Blog</a> |
-  <a href="https://www.meilisearch.com/docs?utm_campaign=oss&utm_source=github&utm_medium=meilisearch&utm_content=nav">Documentation</a> |
-  <a href="https://www.meilisearch.com/docs/faq?utm_campaign=oss&utm_source=github&utm_medium=meilisearch&utm_content=nav">FAQ</a> |
-  <a href="https://discord.meilisearch.com/?utm_campaign=oss&utm_source=github&utm_medium=meilisearch&utm_content=nav">Discord</a>
-</h4>
+Granola is a standalone fork of Meilisearch for full-text, semantic, and hybrid search. Build it from this repository using Docker Compose or Cargo. The project vendors its Git dependencies and dashboard assets, and starts with telemetry disabled.
 
-<p align="center">
-  <a href="https://deps.rs/repo/github/meilisearch/meilisearch"><img src="https://deps.rs/repo/github/meilisearch/meilisearch/status.svg" alt="Dependency status"></a>
-  <a href="https://github.com/meilisearch/meilisearch/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-MIT-informational" alt="License"></a>
-  <a href="https://github.com/meilisearch/meilisearch/queue"><img alt="Merge Queues enabled" src="https://img.shields.io/badge/Merge_Queues-enabled-%2357cf60?logo=github"></a>
-</p>
-
-<p align="center">
-  🚀 <strong>We’re launching Searchandising on Product Hunt!</strong> Pin, boost and hide results with search rules. We’d love your feedback and a follow.
-  <a href="https://www.producthunt.com/products/meilisearch-cloud?launch=meilisearch-searchandising">Check us out on Product Hunt →</a>
-</p>
-<p align="center">
-  <a href="https://www.producthunt.com/products/meilisearch-cloud?utm_source=badge-follow&utm_medium=badge&utm_campaign=badge-meilisearch-cloud" target="_blank"><img src="https://api.producthunt.com/widgets/embed-image/v1/follow.svg?product_id=532742&theme=light" alt="Meilisearch - Fast search and AI retrieval for your apps and sites | Product Hunt" style="width: 250px; height: 54px;" width="250" height="54" /></a>
-</p>
-
-<p align="center">⚡ A lightning-fast search engine that fits effortlessly into your apps, websites, and workflow 🔍</p>
-
-[Meilisearch](https://www.meilisearch.com?utm_campaign=oss&utm_source=github&utm_medium=meilisearch&utm_content=intro) is a search engine for fast, relevant full-text, semantic, and hybrid search. The easiest way to get started and run it in production is [Meilisearch Cloud](https://cloud.meilisearch.com/register?utm_campaign=oss&utm_source=github&utm_medium=meilisearch&utm_content=intro): create a project and run your first search in minutes, with no servers to deploy, upgrade, or maintain. The engine is open source under the MIT license, so you can also self-host it.
-
-<p align="center" name="demo">
-  <a href="https://where2watch.meilisearch.com/?utm_campaign=oss&utm_source=github&utm_medium=meilisearch&utm_content=demo-gif#gh-light-mode-only" target="_blank">
-    <img src="assets/demo-light.gif#gh-light-mode-only" alt="A bright colored application for finding movies screening near the user">
-  </a>
-  <a href="https://where2watch.meilisearch.com/?utm_campaign=oss&utm_source=github&utm_medium=meilisearch&utm_content=demo-gif#gh-dark-mode-only" target="_blank">
-    <img src="assets/demo-dark.gif#gh-dark-mode-only" alt="A dark colored application for finding movies screening near the user">
-  </a>
-</p>
-
-## ☁️ Ways to run Meilisearch
-
-| | What you get | Get started |
-| --- | --- | --- |
-| **Meilisearch Cloud** (recommended) | Managed Meilisearch: no servers to deploy or upgrade, plus monitoring, search analytics, and team management. Available in [9 regions](https://www.meilisearch.com/docs/capabilities/platform/infrastructure/regions?utm_campaign=oss&utm_source=github&utm_medium=meilisearch&utm_content=ways-to-run) across Europe, the Americas, and Asia-Pacific. 14-day trial. | [Create a project](https://cloud.meilisearch.com/register?utm_campaign=oss&utm_source=github&utm_medium=meilisearch&utm_content=ways-to-run) |
-| **Self-hosted, Community Edition** | The open-source engine under the MIT license, on your own infrastructure. | [Quick start](#-quick-start) |
-| **Self-hosted, Enterprise Edition** | Adds sharding and other advanced features. Requires a commercial agreement for production use. | [Editions & licensing](#-editions--licensing) |
-
-Both options run the same engine and expose the same API, so you can start on one and move to the other. See [migrating to Meilisearch Cloud](https://www.meilisearch.com/docs/resources/migration/migrating_cloud?utm_campaign=oss&utm_source=github&utm_medium=meilisearch&utm_content=ways-to-run).
+[Source](https://github.com/archivv-nptel/granola) · [Issues](https://github.com/archivv-nptel/granola/issues) · [Upstream documentation](https://www.meilisearch.com/docs) · [Dependency audit](DEPENDENCY_AUDIT.md)
 
 ## 🚀 Quick start
 
-### 1. Get a Meilisearch instance
+### 1. Start Granola
 
-**Option A: Meilisearch Cloud (recommended).** No install. [Start a 14-day trial](https://cloud.meilisearch.com/register?utm_campaign=oss&utm_source=github&utm_medium=meilisearch&utm_content=quick-start), then create a project and pick a region. Your project URL and API keys are on the project settings page.
-
-**Option B: Self-host.** Run the open-source engine locally with Docker:
-
-```sh
-docker run -it --rm \
-  -p 7700:7700 \
-  -v $(pwd)/meili_data:/meili_data \
-  getmeili/meilisearch:latest
-```
-
-Prefer a binary? Run:
-```sh
-curl -L https://install.meilisearch.com | sh
-./meilisearch
-```
-
-More options: [install Meilisearch locally](https://www.meilisearch.com/docs/resources/self_hosting/getting_started/install_locally?utm_campaign=oss&utm_source=github&utm_medium=meilisearch&utm_content=quick-start).
-
-**Option C: Build this standalone snapshot.** Clone this repository and build the image from its local Dockerfile:
+Clone this repository and build its Docker image:
 
 ```sh
 git clone https://github.com/archivv-nptel/granola.git
@@ -85,14 +16,14 @@ cd granola
 docker compose -f docker-compose.local.yml up --build
 ```
 
-The Compose setup listens on `http://localhost:7700`, persists `/meili_data` in a named volume, and sets `MEILI_NO_ANALYTICS=true` to opt out of analytics.
+The Compose setup listens on `http://localhost:7700`, persists `/meili_data` in a named volume, and keeps telemetry disabled.
 
 With [Rustup](https://rustup.rs/) and the native build tools installed, run `cargo run --release` from the same checkout. To build without the bundled mini-dashboard, use `cargo run --release -p meilisearch --no-default-features`.
 
 ### 2. Add documents
 
 ```sh
-curl -X POST "https://ms-url-example.meilisearch.io/indexes/movies/documents" \
+curl -X POST "http://localhost:7700/indexes/movies/documents" \
   -H 'Content-Type: application/json' \
   -H "Authorization: Bearer apiKey" \
   --data-binary '[
@@ -105,7 +36,7 @@ curl -X POST "https://ms-url-example.meilisearch.io/indexes/movies/documents" \
 ### 3. Search, typo included
 
 ```sh
-curl -X POST "https://ms-url-example.meilisearch.io/indexes/movies/search" \
+curl -X POST "http://localhost:7700/indexes/movies/search" \
   -H 'Content-Type: application/json' \
   -H "Authorization: Bearer apiKey" \
   --data-binary '{ "q": "wondre woman" }'
@@ -180,7 +111,7 @@ Finally, for more in-depth information, refer to our articles explaining fundame
 <details>
 <summary><b>Is there a managed, hosted version of Meilisearch?</b></summary>
 
-Yes. [Meilisearch Cloud](https://www.meilisearch.com/cloud?utm_campaign=oss&utm_source=github&utm_medium=meilisearch&utm_content=faq) is the managed service run by the team that builds Meilisearch. It handles deployment, upgrades, and backups, and adds monitoring, search analytics, and team management. See [Ways to run Meilisearch](#️-ways-to-run-meilisearch).
+Yes. [Meilisearch Cloud](https://www.meilisearch.com/cloud?utm_campaign=oss&utm_source=github&utm_medium=meilisearch&utm_content=faq) is the managed service run by the team that builds Meilisearch. It handles deployment, upgrades, and backups, and adds monitoring, search analytics, and team management. See [Quick start](#-quick-start).
 
 </details>
 
@@ -214,7 +145,7 @@ Yes. Meilisearch supports hybrid and semantic search, conversational search, a n
 
 ## 🧾 Editions & Licensing
 
-The Meilisearch engine is available in two editions. Both can be self-hosted. [Meilisearch Cloud](#️-ways-to-run-meilisearch) runs the engine for you as a managed service.
+Granola inherits the Community and Enterprise editions from Meilisearch. Both can be self-hosted.
 
 ### 🧪 Community Edition (CE)
 
@@ -243,25 +174,11 @@ Meilisearch vendors the following MIT-licensed external crates with code modific
 
 ## 📊 Telemetry
 
-Meilisearch collects **anonymized** user data to help us improve our product. You can [deactivate this](https://www.meilisearch.com/docs/learn/what_is_meilisearch/telemetry?utm_campaign=oss&utm_source=github&utm_medium=meilisearch&utm_content=telemetry#how-to-disable-data-collection) whenever you want.
+Granola disables telemetry by default. To opt in to sending anonymous analytics to Meilisearch, set `MEILI_NO_ANALYTICS=false`, set `no_analytics = false` in the instance configuration, or pass `--no-analytics=false`. See the [dependency audit](DEPENDENCY_AUDIT.md) for details.
 
-To request deletion of collected data, please write to us at [privacy@meilisearch.com](mailto:privacy@meilisearch.com). Remember to include your `Instance UID` in the message, as this helps us quickly find and delete your data.
+## 📫 Get in touch
 
-If you want to know more about the kind of data we collect and what we use it for, check the [telemetry section](https://www.meilisearch.com/docs/learn/what_is_meilisearch/telemetry?utm_campaign=oss&utm_source=github&utm_medium=meilisearch&utm_content=telemetry#how-to-disable-data-collection) of our documentation.
-
-## 📫 Get in touch!
-
-Meilisearch is a search engine created by [Meili](https://www.meilisearch.com/careers), a software development company headquartered in France and with team members all over the world. Want to know more about us? [Check out our blog!](https://blog.meilisearch.com/?utm_campaign=oss&utm_source=github&utm_medium=meilisearch&utm_content=contact)
-
-🗞 [Subscribe to our newsletter](https://share-eu1.hsforms.com/1LN5N0x_GQgq7ss7tXmSykwfg3aq) if you don't want to miss any updates! We promise we won't clutter your mailbox: we only send one edition every two months.
-
-💌 Want to make a suggestion or give feedback? Here are some of the channels where you can reach us:
-
-- For feature requests, please visit our [product repository](https://github.com/meilisearch/product/discussions)
-- Found a bug? Open an [issue](https://github.com/meilisearch/meilisearch/issues)!
-- Want to be part of our Discord community? [Join us!](https://discord.meilisearch.com/?utm_campaign=oss&utm_source=github&utm_medium=meilisearch&utm_content=contact)
-
-Thank you for your support!
+Report bugs in [Granola issues](https://github.com/archivv-nptel/granola/issues) or start a [discussion](https://github.com/archivv-nptel/granola/discussions).
 
 ## 👩‍💻 Contributing
 
@@ -269,7 +186,7 @@ Meilisearch is, and will always be, open-source! If you want to contribute to th
 
 ## 📦 Versioning
 
-Meilisearch releases and their associated binaries are available on the project's [releases page](https://github.com/meilisearch/meilisearch/releases).
+When Granola releases are published, they appear on the project's [releases page](https://github.com/archivv-nptel/granola/releases).
 
 The binaries are versioned following [SemVer conventions](https://semver.org/). To know more, read our [versioning policy](./documentation/versioning-policy.md).
 

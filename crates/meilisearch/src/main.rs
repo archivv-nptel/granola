@@ -208,18 +208,7 @@ pub fn print_launch_resume(opt: &Opt, analytics: Analytics, config_read_from: Op
 
     let protocol =
         if opt.ssl_cert_path.is_some() && opt.ssl_key_path.is_some() { "https" } else { "http" };
-    let ascii_name = r#"
-888b     d888          d8b 888 d8b                                            888
-8888b   d8888          Y8P 888 Y8P                                            888
-88888b.d88888              888                                                888
-888Y88888P888  .d88b.  888 888 888 .d8888b   .d88b.   8888b.  888d888 .d8888b 88888b.
-888 Y888P 888 d8P  Y8b 888 888 888 88K      d8P  Y8b     "88b 888P"  d88P"    888 "88b
-888  Y8P  888 88888888 888 888 888 "Y8888b. 88888888 .d888888 888    888      888  888
-888   "   888 Y8b.     888 888 888      X88 Y8b.     888  888 888    Y88b.    888  888
-888       888  "Y8888  888 888 888  88888P'  "Y8888  "Y888888 888     "Y8888P 888  888
-"#;
-
-    eprintln!("{}", ascii_name);
+    eprintln!("\nGranola\n");
 
     eprintln!(
         "Config file path:\t{:?}",
@@ -249,9 +238,7 @@ pub fn print_launch_resume(opt: &Opt, analytics: Analytics, config_read_from: Op
         if !opt.no_analytics {
             eprintln!(
                 "
-Thank you for using Meilisearch!
-
-\nWe collect anonymized analytics to improve our product and your experience. To learn more, including how to turn off analytics, visit our dedicated documentation page: https://www.meilisearch.com/docs/learn/what_is_meilisearch/telemetry
+Granola is configured to send anonymous telemetry to Meilisearch. Set MEILI_NO_ANALYTICS=true to disable it.
 
 Anonymous telemetry:\t\"Enabled\""
             );
@@ -268,10 +255,10 @@ Anonymous telemetry:\t\"Enabled\""
 
     match (opt.env.as_ref(), &opt.master_key) {
         ("production", Some(_)) => {
-            eprintln!("A master key has been set. Requests to Meilisearch won't be authorized unless you provide an authentication key.");
+            eprintln!("A master key has been set. Requests to Granola won't be authorized unless you provide an authentication key.");
         }
         ("development", Some(master_key)) => {
-            eprintln!("A master key has been set. Requests to Meilisearch won't be authorized unless you provide an authentication key.");
+            eprintln!("A master key has been set. Requests to Granola won't be authorized unless you provide an authentication key.");
 
             if master_key.len() < MASTER_KEY_MIN_SIZE {
                 print_master_key_too_short_warning()
@@ -283,10 +270,8 @@ Anonymous telemetry:\t\"Enabled\""
     }
 
     eprintln!();
-    eprintln!("Check out Meilisearch Cloud!\thttps://www.meilisearch.com/cloud?utm_campaign=oss&utm_source=engine&utm_medium=cli");
-    eprintln!("Documentation:\t\t\thttps://www.meilisearch.com/docs");
-    eprintln!("Source code:\t\t\thttps://github.com/meilisearch/meilisearch");
-    eprintln!("Discord:\t\t\thttps://discord.meilisearch.com");
+    eprintln!("Granola source:\t\t\thttps://github.com/archivv-nptel/granola");
+    eprintln!("Documentation (upstream):\thttps://www.meilisearch.com/docs");
     eprintln!();
 }
 

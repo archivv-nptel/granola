@@ -4,7 +4,7 @@ Fixes #...
 
 ## Use of Generative AI Tools
 
-In accordance with our [contributing policy](https://github.com/meilisearch/meilisearch/blob/main/CONTRIBUTING.md#use-of-generative-ai-tools), using generative AI tooling is not allowed in external contributions meant for Meilisearch. As a result, this PR will not be reviewed unless its description contains the following checked statement:
+In accordance with our [contributing policy](https://github.com/archivv-nptel/granola/blob/main/CONTRIBUTING.md#use-of-generative-ai-tools), using generative AI tooling is not allowed in external contributions meant for Meilisearch. As a result, this PR will not be reviewed unless its description contains the following checked statement:
 
 - [ ] I certify that this contribution (code, PR description, and PR comments) is not using any generative AI tooling
 

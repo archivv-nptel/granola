@@ -72,7 +72,7 @@ impl Release {
         }
 
         let url = format!(
-            "https://api.github.com/repos/meilisearch/meilisearch/releases/tags/v{version}"
+            "https://api.github.com/repos/archivv-nptel/granola/releases/tags/v{version}"
         );
 
         let client = reqwest::Client::builder()
@@ -127,7 +127,7 @@ impl Release {
         };
 
         let url = format!(
-        "https://github.com/meilisearch/meilisearch/releases/download/v{version}/{remote_filename}"
+        "https://github.com/archivv-nptel/granola/releases/download/v{version}/{remote_filename}"
     );
 
         let asset = Asset {

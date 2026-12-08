@@ -12,7 +12,8 @@ permissions:
 
 jobs:
   check-version:
-    if: github.repository == 'meilisearch/meilisearch'
+    # Enable only after Granola has its own release destinations and credentials.
+    if: ${{ false }}
     name: Check the version validity
     runs-on: ubuntu-latest
     # No need to check the version for dry run (cron or workflow_dispatch)

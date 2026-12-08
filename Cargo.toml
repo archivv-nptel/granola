@@ -1,5 +1,6 @@
 [workspace]
 resolver = "2"
+exclude = ["vendor/bbqueue"]
 members = [
     "crates/meilisearch",
     "crates/meilitool",
@@ -32,7 +33,7 @@ authors = [
     "Quentin de Quelen <quentin@dequelen.me>",
     "Clément Renault <clement@meilisearch.com>",
 ]
-description = "Meilisearch HTTP server"
+description = "Granola HTTP server"
 homepage = "https://github.com/archivv-nptel/granola"
 readme = "README.md"
 edition = "2021"

@@ -19,7 +19,10 @@ RUN     set -eux; \
 
 # Run
 FROM    alpine:3.22
-LABEL   org.opencontainers.image.source="https://github.com/meilisearch/meilisearch"
+LABEL   org.opencontainers.image.source="https://github.com/archivv-nptel/granola" \
+        org.opencontainers.image.title="Granola" \
+        org.opencontainers.image.description="Granola"
+ENV     MEILI_NO_ANALYTICS=true
 
 ENV     MEILI_HTTP_ADDR=0.0.0.0:7700
 ENV     MEILI_SERVER_PROVIDER=docker

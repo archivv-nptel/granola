@@ -1,0 +1,15 @@
+[[vendor]]
+path = "vendor/bbqueue"
+upstream = "https://github.com/meilisearch/bbqueue"
+pin = "e8af4a4bccc8eb36b2b0442c4a9c5cb839d1cea2"
+commit = "e8af4a4bccc8eb36b2b0442c4a9c5cb839d1cea2"
+license = "MIT OR Apache-2.0"
+
+[[vendor]]
+path = "vendor/mini-dashboard"
+upstream = "https://github.com/meilisearch/mini-dashboard"
+pin = "v0.4.2"
+commit = "d96a895e3177292c704cc6d12e3077a76819567a"
+license = "MIT"
+asset = "build.zip"
+asset_sha1 = "6a8a76d9ed79357959bc6d4e3816f753a605a27b"

@@ -125,6 +125,10 @@ impl SegmentAnalytics {
         index_scheduler: Arc<IndexScheduler>,
         auth_controller: Arc<AuthController>,
     ) -> Option<Arc<Self>> {
+        if !opt.analytics() {
+            return None;
+        }
+
         let instance_uid = super::find_user_id(&opt.db_path);
         let first_time_run = instance_uid.is_none();
         let instance_uid = instance_uid.unwrap_or_else(Uuid::new_v4);

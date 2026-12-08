@@ -19,7 +19,7 @@ env:
 
     - [ ] Detail the change to the DB format and why they are forward compatible
     - [ ] Forward-compatibility: A database created before this PR and using the features touched by this PR was able to be opened by a Meilisearch produced by the code of this PR.
-    - [ ] Declarative test: add a [declarative test containing a dumpless upgrade](https://github.com/meilisearch/meilisearch/blob/main/TESTING.md#typical-usage)
+    - [ ] Declarative test: add a [declarative test containing a dumpless upgrade](https://github.com/archivv-nptel/granola/blob/main/TESTING.md#typical-usage)
 
 
     ## This PR makes breaking changes
@@ -34,9 +34,9 @@ env:
         - If the change happened in the index-scheduler, make sure the new code can immediately read the old database
         - If the change happened in the meilisearch-auth database, reach out to the team; we don't know yet how to handle these changes
       - [ ] Write the code to go from the old database to the new one
-        - If the change happened in milli, the upgrade function should be written and called [here](https://github.com/meilisearch/meilisearch/blob/3fd86e8d76d7d468b0095d679adb09211ca3b6c0/crates/milli/src/update/upgrade/mod.rs#L24-L47)
-        - If the change happened in the index-scheduler, we've never done it yet, but the right place to do it should be [here](https://github.com/meilisearch/meilisearch/blob/3fd86e8d76d7d468b0095d679adb09211ca3b6c0/crates/index-scheduler/src/scheduler/process_upgrade/mod.rs#L13)
-      - [ ] Declarative test: add a [declarative test containing a dumpless upgrade](https://github.com/meilisearch/meilisearch/blob/main/TESTING.md#typical-usage)
+        - If the change happened in milli, the upgrade function should be written and called [here](https://github.com/archivv-nptel/granola/blob/main/crates/milli/src/update/upgrade/mod.rs#L24-L47)
+        - If the change happened in the index-scheduler, we've never done it yet, but the right place to do it should be [here](https://github.com/archivv-nptel/granola/blob/main/crates/index-scheduler/src/scheduler/process_upgrade.rs#L12)
+      - [ ] Declarative test: add a [declarative test containing a dumpless upgrade](https://github.com/archivv-nptel/granola/blob/main/TESTING.md#typical-usage)
 
 jobs:
   add-comment:

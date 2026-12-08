@@ -15,7 +15,8 @@ on:
 
 jobs:
   build:
-    if: github.repository == 'meilisearch/meilisearch'
+    # Enable only after Granola has its own release destinations and credentials.
+    if: ${{ false }}
     runs-on: ${{ matrix.runner }}
 
     strategy:

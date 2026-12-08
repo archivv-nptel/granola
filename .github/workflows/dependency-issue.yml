@@ -15,8 +15,8 @@ jobs:
       GH_TOKEN: ${{ secrets.MEILI_BOT_GH_PAT }}
     steps:
     - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-    - name: Download the issue template
-      run: curl -s https://raw.githubusercontent.com/meilisearch/meilisearch/main/.github/templates/dependency-issue.md > $ISSUE_TEMPLATE
+    - name: Copy the issue template
+      run: cp .github/templates/dependency-issue.md "$ISSUE_TEMPLATE"
     - name: Create issue
       run: |
         gh issue create \

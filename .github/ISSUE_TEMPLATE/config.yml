@@ -1,6 +1,6 @@
 contact_links:
   - name: Support questions & other
-    url: https://github.com/meilisearch/meilisearch/discussions/new
+    url: https://github.com/archivv-nptel/granola/discussions/new
     about: For any other question, open a discussion in this repository
   - name: Language support request & feedback
     url: https://github.com/meilisearch/product/discussions/categories/feedback-feature-proposal?discussions_q=label%3Aproduct%3Acore%3Atokenizer+category%3A%22Feedback+%26+Feature+Proposal%22
