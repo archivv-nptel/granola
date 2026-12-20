@@ -81,6 +81,7 @@ pub mod render;
 mod render_analytics;
 mod snapshot;
 mod swap_indexes;
+pub mod granola_control_plane;
 pub mod tasks;
 #[cfg(test)]
 mod tasks_test;
@@ -94,6 +95,7 @@ mod webhooks;
         "/chats" => sub(chats::ChatsApi),
         "/mcp" => sub(mcp::McpApi),
         "/tasks" => sub(tasks::TaskApi),
+        "/api/v2/granola/control-plane" => sub(granola_control_plane::GranolaControlPlaneApi),
         "/batches"=>sub(batches::BatchesApi),
         "/indexes" => sub(indexes::IndexesApi),
         // We must stop the search path here because the rest must be configured by each route individually

@@ -106,16 +106,7 @@ impl<'a> BBBuffer {
             let nn1 = NonNull::new_unchecked(self as *const _ as *mut _);
             let nn2 = NonNull::new_unchecked(self as *const _ as *mut _);
 
-            Ok((
-                Producer {
-                    bbq: nn1,
-                    pd: PhantomData,
-                },
-                Consumer {
-                    bbq: nn2,
-                    pd: PhantomData,
-                },
-            ))
+            Ok((Producer { bbq: nn1, pd: PhantomData }, Consumer { bbq: nn2, pd: PhantomData }))
         }
     }
 
@@ -227,11 +218,10 @@ impl<'a> BBBuffer {
         prod: FrameProducer<'a>,
         cons: FrameConsumer<'a>,
     ) -> CoreResult<(), (FrameProducer<'a>, FrameConsumer<'a>)> {
-        self.try_release(prod.producer, cons.consumer)
-            .map_err(|(producer, consumer)| {
-                // Restore the wrapper types
-                (FrameProducer { producer }, FrameConsumer { consumer })
-            })
+        self.try_release(prod.producer, cons.consumer).map_err(|(producer, consumer)| {
+            // Restore the wrapper types
+            (FrameProducer { producer }, FrameConsumer { consumer })
+        })
     }
 }
 
@@ -413,11 +403,7 @@ impl<'a> Producer<'a> {
         let start_of_buf_ptr = inner.buf.get().cast::<u8>();
         let grant_slice = unsafe { from_raw_parts_mut(start_of_buf_ptr.add(start), sz) };
 
-        Ok(GrantW {
-            buf: grant_slice,
-            bbq: self.bbq,
-            to_commit: 0,
-        })
+        Ok(GrantW { buf: grant_slice, bbq: self.bbq, to_commit: 0 })
     }
 
     /// Request a writable, contiguous section of memory of up to
@@ -516,11 +502,7 @@ impl<'a> Producer<'a> {
         let start_of_buf_ptr = inner.buf.get().cast::<u8>();
         let grant_slice = unsafe { from_raw_parts_mut(start_of_buf_ptr.add(start), sz) };
 
-        Ok(GrantW {
-            buf: grant_slice,
-            bbq: self.bbq,
-            to_commit: 0,
-        })
+        Ok(GrantW { buf: grant_slice, bbq: self.bbq, to_commit: 0 })
     }
 }
 
@@ -606,11 +588,7 @@ impl<'a> Consumer<'a> {
         let start_of_buf_ptr = inner.buf.get().cast::<u8>();
         let grant_slice = unsafe { from_raw_parts_mut(start_of_buf_ptr.add(read), sz) };
 
-        Ok(GrantR {
-            buf: grant_slice,
-            bbq: self.bbq,
-            to_release: 0,
-        })
+        Ok(GrantR { buf: grant_slice, bbq: self.bbq, to_release: 0 })
     }
 
     /// Obtains two disjoint slices, which are each contiguous of committed bytes.
@@ -659,12 +637,7 @@ impl<'a> Consumer<'a> {
         let grant_slice1 = unsafe { from_raw_parts_mut(start_of_buf_ptr.add(read), sz1) };
         let grant_slice2 = unsafe { from_raw_parts_mut(start_of_buf_ptr, sz2) };
 
-        Ok(SplitGrantR {
-            buf1: grant_slice1,
-            buf2: grant_slice2,
-            bbq: self.bbq,
-            to_release: 0,
-        })
+        Ok(SplitGrantR { buf1: grant_slice1, buf2: grant_slice2, bbq: self.bbq, to_release: 0 })
     }
 }
 

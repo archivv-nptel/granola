@@ -794,6 +794,12 @@ pub fn configure_data(config: &mut web::ServiceConfig, services: ServicesData, o
         .app_data(logs_route_handle)
         .app_data(logs_stderr_handle)
         .app_data(web::Data::new(opt.clone()))
+        .app_data(web::Data::new(
+            routes::granola_control_plane::GranolaControlPlane::open_from_env(
+                opt.db_path.join("granola-control-plane"),
+            )
+            .expect("failed to initialize Granola shared control plane LMDB stores"),
+        ))
         .app_data(
             web::JsonConfig::default()
                 .limit(http_payload_size_limit)

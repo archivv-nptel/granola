@@ -3,6 +3,7 @@ resolver = "2"
 exclude = ["vendor/bbqueue"]
 members = [
     "crates/meilisearch",
+    "crates/granola-*",
     "crates/meilitool",
     "crates/meilisearch-types",
     "crates/meilisearch-auth",

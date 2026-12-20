@@ -180,10 +180,7 @@ pub fn encode_usize_to_slice(value: usize, length: usize, slice: &mut [u8]) {
         "Tried to encode to smaller than necessary length!",
     );
     debug_assert!(length <= slice.len(), "Not enough space to encode!",);
-    debug_assert!(
-        length <= USIZE_SIZE_PLUS_ONE,
-        "Tried to encode larger than platform supports!",
-    );
+    debug_assert!(length <= USIZE_SIZE_PLUS_ONE, "Tried to encode larger than platform supports!",);
 
     let header_bytes = &mut slice[..length];
 

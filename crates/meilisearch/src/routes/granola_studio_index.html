@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Granola Unified Studio Hub — Batches 1–11 (R24-F01..R24-F55)</title>
+  <style>
+    :root { --bg:#090d1a; --panel:#111931; --border:#243257; --text:#eaf0ff; --muted:#95acd6; --accent:#4f8cff; --ok:#22c55e; --err:#ef4444; }
+    * { box-sizing: border-box; }
+    body { margin:0; font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; background:var(--bg); color:var(--text); }
+    header { padding:18px 28px; border-bottom:1px solid var(--border); display:flex; flex-wrap:wrap; gap:12px; justify-content:space-between; align-items:center; }
+    h1 { margin:0; font-size:20px; }
+    main { max-width:1240px; margin:0 auto; padding:24px 28px; }
+    .grid { display:grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap:14px; margin-bottom:24px; }
+    .card { background:var(--panel); border:1px solid var(--border); border-radius:10px; padding:16px; display:flex; flex-direction:column; gap:8px; }
+    .card a { color:#93c5fd; text-decoration:none; font-weight:600; }
+    .card a:hover { text-decoration:underline; }
+    .muted { color:var(--muted); font-size:12px; }
+    input, button { background:#0c1428; color:var(--text); border:1px solid var(--border); border-radius:6px; padding:8px 10px; font-size:13px; }
+    button { background:var(--accent); border:none; cursor:pointer; font-weight:600; }
+    button.secondary { background:#1d2b4f; border:1px solid var(--border); }
+    pre { background:#070c18; border:1px solid var(--border); border-radius:6px; padding:12px; overflow:auto; max-height:320px; font-size:12px; }
+    .row { display:flex; gap:8px; flex-wrap:wrap; align-items:center; }
+  </style>
+</head>
+<body>
+  <header>
+    <div>
+      <h1>Granola Unified Production Studio Hub</h1>
+      <div class="muted">Batches 1–11 (R24-F01..R24-F55) · Shared AuthController + LMDB Control Plane · Sliding-Window Circuit Breakers · Adaptive 429 · HMAC-SHA256 Usage Ledger</div>
+    </div>
+    <div class="row">
+      <input id="token" type="password" placeholder="Bearer Master Key / API Key / JWT" style="width:260px" />
+      <button onclick="loadLedger()">Load Usage Ledger</button>
+      <button class="secondary" onclick="loadHealth()">Control Plane Health</button>
+    </div>
+  </header>
+  <main>
+    <div class="grid">
+      <div class="card"><a href="/granola-studio/batch-1">Batch 1 (R24-F01..R24-F05)</a><div class="muted">Raft Sharding, ReBAC RoaringBitmap, Vector Quantization, Hybrid Fusion, Neural Reranker</div></div>
+      <div class="card"><a href="/granola-studio/batch-2">Batch 2 (R24-F06..R24-F10)</a><div class="muted">Grounded RAG, MCP Server v2, Streaming gRPC/Arrow Ingest, Authzed Isolation, AI Router DLP</div></div>
+      <div class="card"><a href="/granola-studio/batch-3">Batch 3 (R24-F11..R24-F15)</a><div class="muted">Telemetry Hook, MCP Tool Contract, CloudEvents Bridge, Hybrid Adapter, CI Suite</div></div>
+      <div class="card"><a href="/granola-studio/batch-4">Batch 4 (R24-F16..R24-F20)</a><div class="muted">Frozen SDKs, Storage Partitions, E2EE Vault, Onboarding Importer, Billing Metering</div></div>
+      <div class="card"><a href="/granola-studio/batch-5">Batch 5 (R24-F21..R24-F25)</a><div class="muted">Edge Cache, CRDT Collab, Embedded BI, Deterministic PDF Export, Feature Flags</div></div>
+      <div class="card"><a href="/granola-studio/batch-6">Batch 6 (R24-F26..R24-F30)</a><div class="muted">Email Edge, SSO/SCIM, LightRAG Graph, Voice TTS, Neural OCR</div></div>
+      <div class="card"><a href="/granola-studio/batch-7">Batch 7 (R24-F31..R24-F35)</a><div class="muted">Sovereign Bundle, Plugin Runtime, i18n Pack, PWA Sync, Autonomous Agent</div></div>
+      <div class="card"><a href="/granola-studio/batch-8">Batch 8 (R24-F36..R24-F40)</a><div class="muted">Geo-Replication, Federated Sharing, Web App, Desktop App, Platform Integration</div></div>
+      <div class="card"><a href="/granola-studio/batch-9">Batch 9 (R24-F41..R24-F45)</a><div class="muted">Raft Cluster v2, Arroy+SPLADE, ONNX Reranker, ReBAC Bitmap ACL, Disk BQ/SQ8 HNSW</div></div>
+      <div class="card"><a href="/granola-studio/batch-10">Batch 10 (R24-F46..R24-F50)</a><div class="muted">Federated 43-Repo RAG/MCP, CDC Streaming, Merchandising Studio, Ranking A/B Lab, Blue-Green Swap</div></div>
+      <div class="card"><a href="/granola-studio/batch-11">Batch 11 (R24-F51..R24-F55)</a><div class="muted">Tenant Namespaces, Session Personalization, Semantic Cache, Multilingual Tokenizer, Faceted Aggregations</div></div>
+      <div class="card"><a href="/granola-studio/batch-12">Batch 12 (R24-F56..R24-F60)</a><div class="muted">Query Rewriting, Visual Search, Searchable E2EE Vault, ColBERT MaxSim, Synonym &amp; Taxonomy Builder</div></div>
+      <div class="card"><a href="/granola-studio/batch-13">Batch 13 (R24-F61..R24-F65)</a><div class="muted">Migration Proxy, Edge Search Delivery Network, Semantic Chunker, Drift Monitor (R07), BYOC Kubernetes Operator</div></div>
+      <div class="card"><a href="/granola-studio/batch-14">Batch 14 (R24-F66..R24-F70)</a>
+    <a class="card" href="/granola-studio/batch-15"><strong>Batch 15 (R24-F71..R24-F75)</strong><span>RAG Eval CI, NL Filter, PITR Snapshots, Sovereign FIPS, Cost Right-Sizer</span></a>
+    <a class="card" href="/granola-studio/batch-16"><strong>Batch 16 (R24-F76..R24-F80 Final)</strong><span>Media Segments, Metered API, LTR Engine, Open-Weight Models, NL AI Exec</span></a><div class="muted">Code AST &amp; Symbol Index, R42 Graph Retrieval Bridge, SQL/R37 BI Connector, WASM Edge SDK, Dynamic Time-Decay Curves</div></div>
+    </div>
+
+    <section class="card">
+      <div class="row" style="justify-content:space-between">
+        <strong>Control Plane Live Output (HMAC-SHA256 Usage Ledger &amp; Resilience Telemetry)</strong>
+        <span id="status" class="muted">Enter a Bearer token above and click Load Usage Ledger or Control Plane Health.</span>
+      </div>
+      <pre id="out">{}</pre>
+    </section>
+  </main>
+  <script>
+    function authHeaders() {
+      const tok = document.getElementById('token').value.trim();
+      const h = {};
+      if (tok) h['Authorization'] = tok.startsWith('Bearer ') ? tok : 'Bearer ' + tok;
+      return h;
+    }
+    async function callCp(path) {
+      document.getElementById('status').textContent = 'Loading ' + path + ' ...';
+      const res = await fetch(path, { headers: authHeaders() });
+      const txt = await res.text();
+      try { document.getElementById('out').textContent = JSON.stringify(JSON.parse(txt), null, 2); }
+      catch (_) { document.getElementById('out').textContent = txt; }
+      document.getElementById('status').textContent = 'HTTP ' + res.status;
+    }
+    function loadLedger() { return callCp('/api/v2/granola/control-plane/usage-ledger'); }
+    function loadHealth() { return callCp('/api/v2/granola/control-plane/health'); }
+  </script>
+</body>
+</html>

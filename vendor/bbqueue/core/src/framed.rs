@@ -233,7 +233,6 @@ impl<'a> FrameGrantR<'a> {
 
     /// Set whether the read fram should be automatically released
     pub fn auto_release(&mut self, is_auto: bool) {
-        self.grant_r
-            .to_release(if is_auto { self.grant_r.len() } else { 0 });
+        self.grant_r.to_release(if is_auto { self.grant_r.len() } else { 0 });
     }
 }
