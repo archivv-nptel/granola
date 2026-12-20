@@ -49,6 +49,7 @@ jsonwebtoken = { version = "10.4.0", default-features = false, features = ["rust
 lazy_static = "1.5.0"
 liquid = "0.26.11"
 meilisearch-auth = { path = "../meilisearch-auth" }
+granola-auth-guard = { path = "../granola-auth-guard" }
 meilisearch-types = { path = "../meilisearch-types" }
 memmap2 = "0.9.11"
 mime = "0.3.17"

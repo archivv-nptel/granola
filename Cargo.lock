@@ -2854,6 +2854,25 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "e4eba85ea1d0a966a983acd07deee566e67395d2d96b6fb39e62b5a833f1eb0b"
 
 [[package]]
+name = "granola-auth-guard"
+version = "1.58.0"
+dependencies = [
+ "actix-http",
+ "actix-web",
+ "base64 0.22.1",
+ "heed",
+ "hex",
+ "hmac",
+ "ring",
+ "serde",
+ "serde_json",
+ "sha2",
+ "tempfile",
+ "thiserror 2.0.20",
+ "uuid",
+]
+
+[[package]]
 name = "grenad"
 version = "0.5.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -3060,6 +3079,7 @@ dependencies = [
  "lmdb-master-sys",
  "once_cell",
  "page_size",
+ "serde",
  "synchronoise",
  "url",
 ]
@@ -4235,6 +4255,7 @@ dependencies = [
  "fst",
  "futures",
  "futures-util",
+ "granola-auth-guard",
  "hex",
  "http-client",
  "humantime",

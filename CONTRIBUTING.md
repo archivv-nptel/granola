@@ -260,3 +260,13 @@ For each release, the following assets are created:
 <hr>
 
 Thank you again for reading this through, we can not wait to begin to work with you if you made your way through this contributing guide ❤️
+
+
+## Granola 4-Layer Production & Verification Gate Standards
+
+All contributions to `archivv-nptel/granola` must satisfy the repository verification gate before merge:
+
+1. **Formatting & Linting**: `cargo fmt --all -- --check` and strict `cargo clippy` (`-D warnings -D clippy::todo`) with zero warnings.
+2. **Real Persistence & Auth**: Use real ACID LMDB (`heed`) repositories and `granola-auth-guard` backed by `GRANOLA_SIGNING_SECRET` (no volatile in-memory route adapters, no hardcoded secrets, no spoofable `x-tenant-id`/`x-actor-*` headers, and no FNV-1a/MD5 placeholder hashes).
+3. **Machine-Verified Test Evidence**: Run `node scripts/ci/run-cargo-test-json.mjs --out <report.json> -- <cargo-test-args>` and validate via `node scripts/ci/verify-pr-evidence.mjs --test-report <report.json>`.
+4. **Master Tracker Safety**: Never use `Closes #6`, `Fixes #6`, `Closes #7`, or `Fixes #7` in commit messages or PR descriptions; reference `Part of #6 (<FEATURE_IDs>)` or `Part of #7 (<FEATURE_IDs>)`.

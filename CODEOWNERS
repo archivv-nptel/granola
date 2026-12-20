@@ -1,0 +1,9 @@
+# Protected governance, CI, security, and engineering standard paths
+/.github/workflows/ @archivv-nptel
+/scripts/ci/ @archivv-nptel
+/ci/ @archivv-nptel
+/docs/engineering/ @archivv-nptel
+/crates/granola-auth-guard/ @archivv-nptel
+/AGENTS.md @archivv-nptel
+/CONTRIBUTING.md @archivv-nptel
+/.github/pull_request_template.md @archivv-nptel
